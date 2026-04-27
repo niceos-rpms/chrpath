@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "chrpath_0.16.orig.tar.gz",
+      "gost12": "5659569d054af4f1d9a6b1a2ed3f6d5016248014cb602ee6313fdd80fe13f4c7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "chrpath_0.16.orig.tar.gz",
+      "remote_url": "http://deb.debian.org/debian/pool/main/c/chrpath/chrpath_0.16.orig.tar.gz",
+      "sha256": "bb0d4c54bac2990e1bdf8132f2c9477ae752859d523e141e72b3b11a12c26e7b",
+      "size": 134506,
+      "token": "http://deb.debian.org/debian/pool/main/c/chrpath/chrpath_0.16.orig.tar.gz",
+      "wanted": "chrpath_0.16.orig.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "chrpath",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.16-1",
+    "name": "chrpath",
+    "release": "1",
+    "version": "0.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "chrpath.spec",
+    "gost12": "2f70f569bca2e9fc794ecad8e2ccf6e54503891a5e77a22a0d92bf30e68c5c4a",
+    "preprocessed_sha256": "d09926291d05778767226b6118fb1edb7489d1fc8ea9ec8f7be5c1a7097c863a",
+    "sha256": "1e0c393f353680b4a0486396d4bc57bc7c556924aa854e6c71ce422345f951b5"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "actions": [
+    "spec_updated",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "chrpath",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.16-1",
+        "old": "0.16-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "chrpath",
+        "old": "chrpath"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.16",
+        "old": "0.16"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "chrpath_0.16.orig.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": true,
+      "changed_vs_lock": true,
+      "dst_sha256": "fd47b4397ef77248bd482c26d613ce8312a533ddb623d5127242d65c198f98bc",
+      "exists_in_core": true,
+      "new_sha256": "1e0c393f353680b4a0486396d4bc57bc7c556924aa854e6c71ce422345f951b5",
+      "old_lock_sha256": "fd47b4397ef77248bd482c26d613ce8312a533ddb623d5127242d65c198f98bc"
+    },
+    "spec_file": "chrpath.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "chrpath",
+  "run_id": "20260427T175349Z"
+}

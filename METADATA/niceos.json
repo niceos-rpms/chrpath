@@ -1,0 +1,96 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:chrpath:chrpath:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/chrpath@0.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": true,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": true
+  },
+  "lock_sha256": "5486e2c94c066bb949af5f078c5df310a996e37b2f1de1475323775c13548968",
+  "metadata_format": 2,
+  "package_dir": "chrpath",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/chrpath.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "chrpath_0.16.orig.tar.gz",
+        "gost12": "5659569d054af4f1d9a6b1a2ed3f6d5016248014cb602ee6313fdd80fe13f4c7",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "chrpath_0.16.orig.tar.gz",
+        "remote_url": "http://deb.debian.org/debian/pool/main/c/chrpath/chrpath_0.16.orig.tar.gz",
+        "sha256": "bb0d4c54bac2990e1bdf8132f2c9477ae752859d523e141e72b3b11a12c26e7b",
+        "size": 134506,
+        "token": "http://deb.debian.org/debian/pool/main/c/chrpath/chrpath_0.16.orig.tar.gz",
+        "wanted": "chrpath_0.16.orig.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.16-1",
+    "gost12": "2f70f569bca2e9fc794ecad8e2ccf6e54503891a5e77a22a0d92bf30e68c5c4a",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "chrpath",
+    "preprocessed_sha256": "d09926291d05778767226b6118fb1edb7489d1fc8ea9ec8f7be5c1a7097c863a",
+    "release": "1",
+    "sha256": "1e0c393f353680b4a0486396d4bc57bc7c556924aa854e6c71ce422345f951b5",
+    "summary": "Modifies the dynamic library load path of ELF executables and libraries",
+    "url": "https://alioth.debian.org/projects/chrpath/",
+    "version": "0.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "alioth.debian.org",
+      "deb.debian.org"
+    ]
+  }
+}

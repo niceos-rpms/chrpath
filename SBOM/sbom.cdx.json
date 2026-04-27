@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://alioth.debian.org/projects/chrpath/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "chrpath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "chrpath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1e0c393f353680b4a0486396d4bc57bc7c556924aa854e6c71ce422345f951b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5486e2c94c066bb949af5f078c5df310a996e37b2f1de1475323775c13548968"
+        }
+      ],
+      "purl": "pkg:rpm/chrpath@0.16-1",
+      "type": "library",
+      "version": "0.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bb0d4c54bac2990e1bdf8132f2c9477ae752859d523e141e72b3b11a12c26e7b"
+        }
+      ],
+      "name": "chrpath_0.16.orig.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://deb.debian.org/debian/pool/main/c/chrpath/chrpath_0.16.orig.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "chrpath_0.16.orig.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://alioth.debian.org/projects/chrpath/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "chrpath",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "chrpath"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1e0c393f353680b4a0486396d4bc57bc7c556924aa854e6c71ce422345f951b5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5486e2c94c066bb949af5f078c5df310a996e37b2f1de1475323775c13548968"
+        }
+      ],
+      "purl": "pkg:rpm/chrpath@0.16-1",
+      "type": "library",
+      "version": "0.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
